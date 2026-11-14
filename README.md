@@ -5,7 +5,8 @@
 > Zero dependencies. MIT. ~450 lines.
 
 ```bash
-pip install tiny-mcp-registry
+# From GitHub (recommended -- not yet on PyPI)
+pip install git+https://github.com/hussain-alsaibai/tiny-mcp-registry.git
 # or just copy tiny_mcp_registry/mcp_registry.py
 ```
 
